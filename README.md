@@ -1,11 +1,11 @@
-<div align="center">
-  <img src="assets/banner.svg" alt="Goshen — trading workspace, execution engine, broker bridge" width="100%" />
+﻿<div align="center">
+  <img src="assets/banner-goshen.svg" alt="Goshen â€” trading workspace, execution engine, broker bridge" width="100%" />
 </div>
 
 <h1 align="center">Goshen</h1>
 
 <p align="center">
-  <strong>A complete trading ecosystem — real-time workspace, server-side execution engine, multi-broker bridge, and signal-bot tooling.</strong><br />
+  <strong>A complete trading ecosystem â€” real-time workspace, server-side execution engine, multi-broker bridge, and signal-bot tooling.</strong><br />
   One account. One session. Market data, orders and settlement wired end-to-end.
 </p>
 
@@ -30,9 +30,9 @@ The signal-bot monorepo is the public side of the ecosystem: a React Native app,
 
 | Repository | Visibility | What it is |
 | :--- | :---: | :--- |
-| **[`goshen-platform`](https://github.com/oxiadigital/goshen-platform)** | 🔒 **Private** | The full trading platform: Next.js workspace, admin control tower, NestJS + Prisma API, execution engine, and the **Goshen Connect** extension. Access is limited to the Goshen team and approved collaborators. |
-| **[`goshen-signal-bot`](https://github.com/oxiadigital/goshen-signal-bot)** | 🌐 **Public** | Monorepo for the Goshen Signal Bot: React Native + Expo app, Node.js + Express backend, and the MV3 signal extension. |
-| **[`goshen-signal-bot-app`](https://github.com/oxiadigital/goshen-signal-bot-app)** | 🌐 **Public** | Android build pipeline for the Signal Bot app (GitHub Actions → APK). |
+| **[`goshen-platform`](https://github.com/oxiadigital/goshen-platform)** | ðŸ”’ **Private** | The full trading platform: Next.js workspace, admin control tower, NestJS + Prisma API, execution engine, and the **Goshen Connect** extension. Access is limited to the Goshen team and approved collaborators. |
+| **[`goshen-signal-bot`](https://github.com/oxiadigital/goshen-signal-bot)** | ðŸŒ **Public** | Monorepo for the Goshen Signal Bot: React Native + Expo app, Node.js + Express backend, and the MV3 signal extension. |
+| **[`goshen-signal-bot-app`](https://github.com/oxiadigital/goshen-signal-bot-app)** | ðŸŒ **Public** | Android build pipeline for the Signal Bot app (GitHub Actions â†’ APK). |
 
 > **Private repository:** `goshen-platform` is not publicly browsable. If you are a collaborator, use your existing access. Otherwise open an issue in this repository with your GitHub username and the reason for access.
 
@@ -74,14 +74,14 @@ flowchart LR
 
 ## What the platform includes
 
-- **Trading workspace** — live charts, indicators, signal panel, one-click and timed orders, open-trade markers, settlement effects, and Demo/Live balance switching.
-- **Server-side execution** — a persistent engine socket per user, broker and balance. Orders and settlements come from the broker's own events; the browser is only needed once to capture the session.
-- **Multi-broker bridge** — Pocket Option, Quotex, IQ Option, Olymp Trade, Binomo and Deriv adapters behind one session manager.
-- **Goshen Connect (MV3)** — extension-first broker linking, session handoff, cookie fallback, and an animated gateway → relay → auth → verify timeline.
-- **Copy trading** — trader search, private profiles, follower ledgers, and broker-level execution.
-- **Wallet, affiliates and rewards** — deposits, withdrawals, payout reviews, affiliate trees and reward campaigns.
-- **Admin control tower** — users, KYC, wallets, treasury, payouts, governance, audit trail and system health.
-- **Security** — AES-256-GCM encrypted broker sessions at rest, server-side secrets only, and no broker credentials in client code.
+- **Trading workspace** â€” live charts, indicators, signal panel, one-click and timed orders, open-trade markers, settlement effects, and Demo/Live balance switching.
+- **Server-side execution** â€” a persistent engine socket per user, broker and balance. Orders and settlements come from the broker's own events; the browser is only needed once to capture the session.
+- **Multi-broker bridge** â€” Pocket Option, Quotex, IQ Option, Olymp Trade, Binomo and Deriv adapters behind one session manager.
+- **Goshen Connect (MV3)** â€” extension-first broker linking, session handoff, cookie fallback, and an animated gateway â†’ relay â†’ auth â†’ verify timeline.
+- **Copy trading** â€” trader search, private profiles, follower ledgers, and broker-level execution.
+- **Wallet, affiliates and rewards** â€” deposits, withdrawals, payout reviews, affiliate trees and reward campaigns.
+- **Admin control tower** â€” users, KYC, wallets, treasury, payouts, governance, audit trail and system health.
+- **Security** â€” AES-256-GCM encrypted broker sessions at rest, server-side secrets only, and no broker credentials in client code.
 
 ## Tech stack
 
@@ -124,7 +124,7 @@ Full setup, environment variables and database migrations are documented in the 
 | Trading workspace & admin tower | Active development |
 | Platform API & ledger | Active development |
 | Execution engine (server-side orders/settlement) | Pocket Option verified end-to-end; additional broker adapters in progress |
-| Goshen Connect extension | `v1.6.1` release — Pocket Option, Quotex, IQ Option, Olymp Trade, Binomo, Deriv |
+| Goshen Connect extension | `v1.6.1` release â€” Pocket Option, Quotex, IQ Option, Olymp Trade, Binomo, Deriv |
 | Signal Bot monorepo | Public |
 | Signal Bot Android build | Public |
 
