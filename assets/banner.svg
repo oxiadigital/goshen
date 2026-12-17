@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Goshen ecosystem">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0a14"/>
+      <stop offset="0.55" stop-color="#120f22"/>
+      <stop offset="1" stop-color="#0d1620"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7b61ff"/>
+      <stop offset="1" stop-color="#00a79e"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.15" cy="0.1" r="0.9">
+      <stop offset="0" stop-color="#7b61ff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#7b61ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.9" cy="0.9" r="0.8">
+      <stop offset="0" stop-color="#00a79e" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#00a79e" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#ffffff" stroke-opacity="0.035"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="320" fill="url(#bg)"/>
+  <rect width="1280" height="320" fill="url(#grid)"/>
+  <rect width="1280" height="320" fill="url(#glow)"/>
+  <rect width="1280" height="320" fill="url(#glow2)"/>
+  <rect x="0" y="0" width="1280" height="6" fill="url(#accent)"/>
+
+  <g transform="translate(84,74) scale(0.34)">
+    <path d="M120 0 L392 0 C458.274 0 512 53.726 512 120 L512 392 C512 458.274 458.274 512 392 512 L120 512 C53.726 512 0 458.274 0 392 L0 120 C0 53.726 53.726 0 120 0 Z" fill="#7b61ff"/>
+    <path d="M202.761 122.267 C202.761 92.864 226.597 69.028 256 69.028 C285.403 69.028 309.239 92.864 309.239 122.267 C309.239 148.491 290.277 170.287 265.317 174.693 L265.317 219.427 L285.281 219.427 C307.333 219.427 325.21 237.304 325.21 259.356 L325.21 317.626 L358.923 336.98 C368.689 325.328 383.351 317.919 399.744 317.919 C429.147 317.919 452.983 341.754 452.983 371.157 C452.983 400.56 429.147 424.396 399.744 424.396 C370.341 424.396 346.506 400.56 346.506 371.157 C346.506 364.831 347.609 358.762 349.634 353.133 L320.639 336.488 C313.955 349.188 300.629 357.847 285.281 357.847 L226.719 357.847 C211.371 357.847 198.045 349.188 191.361 336.488 L162.366 353.133 C164.391 358.762 165.494 364.831 165.494 371.157 C165.494 400.56 141.659 424.396 112.256 424.396 C82.853 424.396 59.017 400.56 59.017 371.157 C59.017 341.754 82.853 317.919 112.256 317.919 C128.649 317.919 143.311 325.328 153.077 336.98 L186.79 317.626 L186.79 259.356 C186.79 237.304 204.667 219.427 226.719 219.427 L246.683 219.427 L246.683 174.693 C221.723 170.287 202.761 148.491 202.761 122.267 Z M256 90.324 C238.358 90.324 224.057 104.625 224.057 122.267 C224.057 139.909 238.358 154.21 256 154.21 C273.642 154.21 287.943 139.909 287.943 122.267 C287.943 104.625 273.642 90.324 256 90.324 Z M270.692 258.531 C270.236 262.178 272.823 265.504 276.47 265.96 L286.526 267.217 L268.233 292.162 L252.396 278.305 C249.585 275.845 245.293 276.183 242.902 279.053 L216.283 310.996 C213.93 313.82 214.311 318.016 217.135 320.369 C219.958 322.722 224.154 322.34 226.507 319.517 L248.762 292.811 L264.927 306.955 C267.861 309.522 272.371 309.026 274.676 305.882 L289.636 285.483 C290.438 287.805 292.501 289.592 295.103 289.917 C298.75 290.373 302.076 287.786 302.532 284.139 L305.178 262.975 C305.717 259.238 303.045 255.796 299.297 255.4 L278.121 252.753 C274.474 252.297 271.148 254.884 270.692 258.531 Z M112.256 339.214 C94.614 339.214 80.313 353.515 80.313 371.157 C80.313 388.799 94.614 403.1 112.256 403.1 C129.898 403.1 144.199 388.799 144.199 371.157 C144.199 353.515 129.898 339.214 112.256 339.214 Z M399.744 339.214 C382.102 339.214 367.801 353.515 367.801 371.157 C367.801 388.799 382.102 403.1 399.744 403.1 C417.386 403.1 431.687 388.799 431.687 371.157 C431.687 353.515 417.386 339.214 399.744 339.214 Z" fill="#ffffff"/>
+  </g>
+
+  <text x="290" y="152" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="74" font-weight="700" fill="#ffffff" letter-spacing="2">GOSHEN</text>
+  <text x="293" y="198" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="22" fill="#b9b3d9">Trading workspace · execution engine · broker bridge</text>
+
+  <g font-family="Inter, Segoe UI, Arial, sans-serif" font-size="18">
+    <g transform="translate(880,96)">
+      <rect width="300" height="44" rx="22" fill="#ffffff" fill-opacity="0.05" stroke="#7b61ff" stroke-opacity="0.45"/>
+      <circle cx="24" cy="22" r="5" fill="#7b61ff"/>
+      <text x="44" y="28" fill="#e9e5ff">Real-time trading workspace</text>
+    </g>
+    <g transform="translate(880,150)">
+      <rect width="300" height="44" rx="22" fill="#ffffff" fill-opacity="0.05" stroke="#00a79e" stroke-opacity="0.45"/>
+      <circle cx="24" cy="22" r="5" fill="#00a79e"/>
+      <text x="44" y="28" fill="#dcf7f5">Server-side execution</text>
+    </g>
+    <g transform="translate(880,204)">
+      <rect width="300" height="44" rx="22" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.18"/>
+      <circle cx="24" cy="22" r="5" fill="#ffb020"/>
+      <text x="44" y="28" fill="#f4f2ff">Multi-broker bridge</text>
+    </g>
+  </g>
+</svg>
